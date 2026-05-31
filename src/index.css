@@ -14,3 +14,56 @@
 .bi {
     margin-right:10px;
 }
+
+.story{
+    height: 60px;
+}
+
+
+.post-profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.post-image{
+    width: 50%;
+    height: 70%;
+    /* border-radius: 50%; */
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+
+.story-profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+
+
+.sugg-profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.suggestions{
+    width: 80%;
+
+}
+
+.profile-card{
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  /* height: 300px;           The parent needs a height to center within! */
+
+}
